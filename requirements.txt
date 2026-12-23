@@ -30,6 +30,12 @@ fastapi>=0.115.0           # Framework REST API modern & super cepat dengan doku
 pydantic>=2.9.0            # Validasi data masuk/keluar secara ketat (mencegah bug tipe data di produksi)
 uvicorn>=0.30.0            # Server ASGI untuk menjalankan aplikasi FastAPI secara real-time
 
-# --- 6. Pengujian Otomatis (Software Engineering Best Practice) ---
-pytest>=8.3.0              # Framework unit test & integration test untuk memastikan kode bebas bug
+# --- 6. Visualisasi Data & Jupyter Notebook Interaktif ---
+matplotlib>=3.9.0          # Grafik distribusi, lingkaran jam sin/cos, kurva ROC/PR, & SHAP/Attention
+ipykernel>=6.29.0          # Kernel Python agar notebook .ipynb bisa dijalankan di VS Code / Jupyter
+nbformat>=5.10.0           # Standar format dokumen Jupyter Notebook (.ipynb)
+nbclient>=0.10.0           # Eksekutor otomatis sel-sel notebook secara berurutan
+
+# --- 7. Pengujian Otomatis & Klien HTTP ---
+pytest>=8.3.0              # Framework unit test & integration test
 httpx>=0.27.0              # Klien HTTP modern yang dipakai FastAPI TestClient untuk menguji API
