@@ -1,0 +1,35 @@
+# ==============================================================================
+# DAFTAR PUSTAKA (DEPENDENCIES) - ENTERPRISE REAL-TIME FRAUD DETECTION SYSTEM
+# ==============================================================================
+# Di perusahaan besar (seperti GoPay/GoTo, Stripe, PayPal, ShopeePay, Bank Digital),
+# sistem AI tidak dibuat dari nol, melainkan dirakit dari library open-source
+# standar industri yang sudah teruji untuk kecepatan, akurasi, dan skalabilitas.
+#
+# Catatan Instalasi PyTorch CPU (hemat kuota & cepat untuk belajar di laptop/server tanpa GPU):
+#   uv pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   uv pip install -r requirements.txt
+# ==============================================================================
+
+# --- 1. Fondasi Komputasi & Manipulasi Data ---
+numpy>=1.26.0              # Operasi array/matriks matematika super cepat (tulang punggung ML/DL)
+pandas>=2.2.0              # Pengolahan data tabel (seperti Excel raksasa di dalam kode Python)
+
+# --- 2. Machine Learning Klasik & Modern (Tabular) ---
+scikit-learn>=1.5.0        # Split data, StandardScaler (normalisasi), evaluasi ROC-AUC / PR-AUC / F1
+lightgbm>=4.5.0            # GBDT buatan Microsoft: super cepat, hemat memori, favorit di industri Fintech
+xgboost>=2.1.0             # GBDT legendaris: juara Kaggle & standar deteksi fraud di banyak bank global
+
+# --- 3. Deep Learning Modern (Arsitektur Transformer) ---
+torch>=2.3.0               # PyTorch (Meta AI): standar #1 riset & produksi Deep Learning modern
+
+# --- 4. Penyimpanan Model (Serialization) ---
+joblib>=1.4.0              # Menyimpan objek preprocessor & model ML ke disk agar siap dipakai ulang
+
+# --- 5. Production API Microservice (Serving ke Aplikasi Mobile/Web) ---
+fastapi>=0.115.0           # Framework REST API modern & super cepat dengan dokumentasi Swagger otomatis
+pydantic>=2.9.0            # Validasi data masuk/keluar secara ketat (mencegah bug tipe data di produksi)
+uvicorn>=0.30.0            # Server ASGI untuk menjalankan aplikasi FastAPI secara real-time
+
+# --- 6. Pengujian Otomatis (Software Engineering Best Practice) ---
+pytest>=8.3.0              # Framework unit test & integration test untuk memastikan kode bebas bug
+httpx>=0.27.0              # Klien HTTP modern yang dipakai FastAPI TestClient untuk menguji API
